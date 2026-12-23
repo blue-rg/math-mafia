@@ -4,5 +4,5 @@
 //
 // 이 파일은 누구나 볼 수 있으니 비밀번호는 절대 적지 마세요.
 window.GAME_CONFIG = {
-  databaseURL: ""
+  databaseURL: "https://math641-default-rtdb.firebaseio.com/"
 };
